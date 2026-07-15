@@ -1,10 +1,11 @@
 'use client';
 
-import './layout.css';
+import { Suspense } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
+import "./layout.css";
 import { confirmPayment } from "../action";
 
-const Page = () => {
+function CheckoutContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -33,6 +34,12 @@ const Page = () => {
       </div>
     </div>
   );
-};
+}
 
-export default Page;
+export default function Page() {
+  return (
+    <Suspense fallback={<p>Loading...</p>}>
+      <CheckoutContent />
+    </Suspense>
+  );
+}
