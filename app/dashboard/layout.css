@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f4f7fc;
+}
+
+.dashboard{
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.dashboard h1{
+    text-align: center;
+    font-size: 40px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.dashboard h2{
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.card{
+    width: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card h2{
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.card h1{
+    color: #635BFF;
+    font-size: 45px;
+}
+
+.card p{
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.card span{
+    color: gray;
+}
+
+.success{
+    color: green;
+    font-weight: bold;
+}
+
+/* Transaction History */
+
+.history{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.history h2{
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th{
+    background: #635BFF;
+    color: white;
+    padding: 15px;
+}
+
+table td{
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+table tr:hover{
+    background: #f5f5f5;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.cards{
+    flex-direction: column;
+    align-items: center;
+}
+
+.card{
+    width: 100%;
+}
+
+.dashboard h1{
+    font-size: 30px;
+}
+
+table{
+    font-size: 14px;
+}
+
+}
